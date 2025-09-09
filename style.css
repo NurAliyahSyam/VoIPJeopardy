@@ -1,0 +1,8 @@
+/* ===== VoIP Jeopardy Styles ===== */
+:root{
+  --bg:#0b1220; --panel:#101a33; --accent:#4f7cff; --text:#eaf1ff; --muted:#93a4c8; --good:#2ecc71; --bad:#e74c3c;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Inter,Arial,sans-serif; background:linear-gradient(180deg,#0a1222,#0b1427 40%,#0e1830); color:var(--text);}
+/* ... (CSS lengkap dari template sebelumnya bisa ditempatkan di sini) ... */
